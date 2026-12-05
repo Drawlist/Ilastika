@@ -1,69 +1,56 @@
-#Words {
-    color: rgb(0, 0, 0);
-    text-align: center;
-    font-size: 50px;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-}
-
-#Work {
-    color: rgb(0, 12, 8);
-    text-align: center;
-    font-size: 70px;
-    font-family: 'Arial Black', Gadget, sans-serif;
-}
-
-#Input {
-    text-align: center;
-    margin-top: 20px;
-}
-
-#Input input[type="text"] {
-    padding: 10px;
-    font-size: 16px;
-    width: 300px;
-    border: 2px solid #ccc;
-    border-radius: 4px;
-}
-
-#Input button {
-    padding: 10px 20px;
-    font-size: 16px;
-    background-color: #4CAF50;
-    color: white;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-}
-
-#Input button:hover {
-    background-color: #45a049;
-}
-
-#Input button:active {
-    background-color: #3e8e41;
-}
-
-#Resultat {
-    margin-top: 20px;
-    font-size: 24px;
-    text-align: center;
-}
-
-#container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-#result {
-  margin-top: 25px;
-  font-size: 28px;
+body {
+  font-family: Arial, sans-serif;
+  font-size: 1.5em;
   font-weight: bold;
+  text-align: center;
+  
 }
 
-#Footer {
-    color: black;
-    text-align: center;
-    font-size: 18px;
+.intro {
+  background-color: bisque ;
+  height: 40px;
+  padding-top: 15px;
+  padding-bottom: 10px;
+  padding-left: 10px;
+
 }
 
+ul  {
+  padding-left: 0px;
+
+}
+
+.contact-info {
+  text-align: center;
+  margin-top: 400px;
+  margin-bottom: 400px;
+}
+
+.contact-adil {
+  text-align: center;  
+}
+
+.section-title {
+  font-size: 2em;
+  margin-top: 40%;
+  
+}
+
+.footer {
+  text-align: center;
+  margin-top: 100%;
+  font-size: 0.8em;
+  color: #888;
+}
+
+.divider {
+  border: none;
+  height: 1px;
+  background-color: #ccc;
+  margin: 30% 0;
+}
+
+.profile-image {
+  height: 80%;
+
+}
