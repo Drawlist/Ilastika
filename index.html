@@ -3,35 +3,40 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My first page</title>
+  <title>Адиль Чуйтенов</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div id="Words"><p>Этот сайт <b><big>тестовый</big></b>, можете выходить с него. Тут я тренируюсь для дальнейших сайтов.</p></div>
-  <hr> 
-  <div id="Work"><p>Введутся технические работы</p>
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoPWD5OJtEWmVw2Iomuc4O-V-MlAhsQFoQgw&s" title="Технические работы" alt="Man working"></div>
-  <div id="container">
-  <div id="Input"><input type="text" placeholder="Введите для автора" maxlength="30">
-  <button type="submit">Отправить</button></div>
-  <p id="result"></p>
+  <h1>Здравствуйте, я, Адиль Чуйтенов!</h1>
+  <p class="intro">Я, школьник, увлекающийся веб-разработкой и программированием.</p>
+  <p>У меня есть соцсети, с которыми вы можете связаться:</p>
+  <ul>
+    <li><a href="https://vk.com">ВКонтакте</a></li>
+    <li><a href="https://www.instagram.com">Instagram</a></li>
+    <li><a href="https://www.linkedin.com">LinkedIn</a></li>
+  </ul>
+  <h2>Мои навыки:</h2>
+  <ul>
+    <li>1. Знаю основы HTML</li>
+    <li>2. Знаю основы CSS</li>
+    <li>3. Знаю основы JavaScript</li>
+    <li>4. Знаю основы Python</li>
+  </ul>
+  <h3>Благoдарю за посещение моего сайта!</h3>
+  <a href="class.html" class="contact-button">Связаться со мной</a>
+  <hr class="divider">
+  <h1 class="section-title">Кто я такой?</h1>
+  <border>
+    Я, Адиль Чуйтенов, школьник, увлекающийся веб-разработкой и программированием. Моя цель - стать профессиональным разработчиком и создавать полезные веб-приложения.
+  </border>
   <script src="script.js"></script>
-
-  <script>
-    const input = document.querySelector('#Input input');
-    const button = document.querySelector('#Input button');
-    const result = document.getElementById('result');
-
-    button.addEventListener('click', () => {
-      const userInput = input.value.trim();
-      if (userInput) {
-        result.textContent = `Вы ввели "${userInput}!" Спасибо за ваше сообщение.`;
-      } else {
-        result.textContent = 'Пожалуйста, введите что-то перед отправкой.';
-      }
-    });
-  </script>
-  <div id="Footer"><footer> <p>© 2026 Все права защищены.</p> 
-  </footer></div>
+  <p>У меня есть много интересных проектов, которые я разрабатываю и планирую делиться ими в будущем. Следите за обновлениями на моем сайте!</p>
+  <p>Если у вас есть вопросы или предложения, не стесняйтесь связаться со мной через мои соцсети или отправить сообщение через форму обратной связи.</p>
+  <p>Спасибо за посещение моего сайта! Надеюсь, вам понравилось!</p>
+  <img src="images/kd.jpeg" alt="Мое фото" class="profile-image">
+  <footer>
+    <p class="footer">&copy; 2026 Адиль Чуйтенов. Все права защищены.</p>
+  </footer>
+  
 </body>
 </html>
